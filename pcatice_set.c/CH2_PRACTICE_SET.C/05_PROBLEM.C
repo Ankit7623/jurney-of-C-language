@@ -1,0 +1,13 @@
+/* 5. 3.0 + 1 will be:
+   a. Integer.
+   b. Floating point number.
+   c. Charactr. */
+
+#include <stdio.h>
+int main()
+{
+    float a = 3.0 + 1;
+    printf("The value of a is %f", a);
+    return 0;
+
+}
